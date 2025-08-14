@@ -1,0 +1,7 @@
+{
+    "git.ignoreLimitWarning": true,
+    "python.pythonPath": "c:/Users/user/OneDrive/Desktop/Final Year Project/Code/Medical image diagnosis/venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "c:/Users/user/OneDrive/Desktop/Final Year Project/Code/Medical image diagnosis/venv/Lib/site-packages"
+    ]
+}

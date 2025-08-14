@@ -1,0 +1,8 @@
+# Ignore all model files
+backend/models/*.h5
+# Optionally ignore the entire models directory
+# backend/models/
+node_modules
+venv/
+venv310/
+VS Code/.venv/
